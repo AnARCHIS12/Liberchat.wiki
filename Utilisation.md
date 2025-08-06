@@ -21,8 +21,7 @@
 ## ⚠️ Limitations actuelles
 
 - Les appels vidéo ne sont pas supportés
-- Pas de support pour les fichiers joints
-- Pas de messages vocaux
+
 
 ## 🔒 Sécurité
 
